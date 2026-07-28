@@ -1,0 +1,6 @@
+.env
+__pycharm__/
+*.log
+node_modules/
+.DS_Store
+*.pyc   
